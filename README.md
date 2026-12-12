@@ -67,7 +67,7 @@ Questo servizio è mantenuto attivo grazie al supporto della community. Se ti è
 Progetto realizzato da **HappyDev**.
 
 *   [GitHub Profile](https://github.com/Pietro352)
-*   [Visita click.io](https://clickio.vercel.app/)
+*   [Visita solydesk](https://clickio.vercel.app/)
 
 ---
 
